@@ -1,2 +1,2 @@
 bepo duplancic 
-verzijasa 1.0
+verzijasa 1111.0
